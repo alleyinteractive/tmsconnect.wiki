@@ -18,5 +18,3 @@ Table of Contents
    1. [[Event Scheduler]]
    2. [[CLI]]
 8. CLI Commands
-9. Extending Linked Post Types and Custom Landing Pages
-
