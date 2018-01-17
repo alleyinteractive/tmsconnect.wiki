@@ -9,4 +9,14 @@ Table of Contents
    2. [[Custom Post Types]]
 4. [[Search]]
    1. [[SearchPress]]
-5. Misc
+   2. [[Facted Search]]
+5. Hooks
+   1. [[Filter Hooks]]
+   2. [[Action Hooks]]
+6. Functions
+7. Sync
+   1. [[Event Scheduler]]
+   2. [[CLI]]
+8. CLI Commands
+9. Extending Linked Post Types and Custom Landing Pages
+
