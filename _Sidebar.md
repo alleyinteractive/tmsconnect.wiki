@@ -17,4 +17,3 @@ Table of Contents
 7. Sync
    1. [[Event Scheduler]]
    2. [[CLI]]
-8. CLI Commands
