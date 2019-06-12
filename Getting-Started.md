@@ -22,4 +22,4 @@ Once activated, the plugin will provide a settings page under the **TMS Objects*
 
 ## Synchronize
 
-The most reliable method of synchronization is via the custom [WP CLI commands](CLI Commands) that are included with the plugin.
+The most reliable method of synchronization is via the custom [WP CLI commands](CLI) that are included with the plugin.
