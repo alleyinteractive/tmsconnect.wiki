@@ -5,7 +5,10 @@ Assuming you have configured a TMS Database connection, you can now run a synchr
 ### Commands
 
 #### Sync
-`wp tmsconnect sync [--reset] [--batch-size=<num>] [<processor>...] [--force] [--post-processing]`
+
+```
+wp tmsconnect sync [--reset] [--batch-size=<num>] [<processor>...] [--force] [--post-processing]
+```
 
 By default, the command will attempt synchronize *all* content types and *all* taxonomy terms. The command will keep track of the "last known synchronization position" (via a cursor) and attempt to *continue* a sync if it previously failed.
 
