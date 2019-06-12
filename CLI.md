@@ -23,7 +23,10 @@ By default, the command will attempt synchronize *all* content types and *all* t
 `--post-processing` Default is `true`. Whether or not to run additional scripts *after* the synchronization is complete. For example, linking terms to objects.
 
 #### Delete
-`wp tmsconnect force_delete_objects`
+
+```
+wp tmsconnect force_delete_objects
+```
 
 Forces a complete purge of all TMS Objects in WordPress. This is useful if you need to re-initialize a collection and start from scratch.
 
